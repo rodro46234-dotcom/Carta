@@ -1,1 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abril y Rodrigo</title>
+<style>
+:root{--bg:#120a10;--card:#1e1219;--rosa:#ff6b9d;--txt:#f6e9ef;--sub:#b59aa8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Georgia,serif;line-height:1.7;padding-bottom:60px}
+section{max-width:560px;margin:0 auto;padding:38px 20px;text-align:center}
+h1{font-size:2.3rem;color:var(--rosa);font-weight:normal}
+h2{font-size:1.3rem;color:var(--rosa);margin-bottom:18px;font-weight:normal}
+.sub{color:var(--sub);font-size:.95rem}
+.counter{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0}
+.box{background:var(--card);border-radius:14px;padding:14px 4px}
+.box b{display:block;font-size:1.9rem;color:#fff;font-family:system-ui,sans-serif}
+.box span{font-size:.7rem;color:var(--sub);text-transform:uppercase;letter-spacing:1px;font-family:system-ui,sans-serif}
+.abrazo{background:var(--card);border-radius:14px;padding:16px;margin-top:10px}
+.abrazo b{color:var(--rosa);font-size:1.5rem}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.galeria img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;cursor:pointer}
+.carta{background:var(--card);border-radius:16px;padding:24px 20px;text-align:left}
+.carta p{margin-bottom:16px;font-size:1.02rem}
+.carta p:last-child{margin-bottom:0}
+.btn{display:inline-block;margin-top:14px;background:var(--rosa);color:#fff;text-decoration:none;padding:12px 22px;border-radius:30px;font-family:system-ui,sans-serif}
+.frase{font-style:italic;color:var(--sub);margin-top:12px}
+.stats p{color:var(--sub);margin:4px 0}
+.stats b{color:var(--txt)}
+#lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9;align-items:center;justify-content:center;padding:10px}
+#lb img{max-width:100%;max-height:100%;border-radius:8px}
+</style>
+</head>
+<body>
 
+<section>
+  <p class="sub">Nuestro tiempo juntos</p>
+  <h1>Abril y Rodrigo ❤️</h1>
+  <p class="sub">Desde el 1 de noviembre de 2026, 2:53 a. m.</p>
+  <div class="counter">
+    <div class="box"><b id="a">0</b><span>Años</span></div>
+    <div class="box"><b id="me">0</b><span>Meses</span></div>
+    <div class="box"><b id="d">0</b><span>Días</span></div>
+    <div class="box"><b id="h">0</b><span>Horas</span></div>
+    <div class="box"><b id="mi">0</b><span>Minutos</span></div>
+    <div class="box"><b id="s">0</b><span>Segundos</span></div>
+  </div>
+  <div class="abrazo" id="abrazo" style="display:none">
+    Faltan <b id="dias17">0</b> días para volver a abrazarnos 🤗
+  </div>
+</section>
+
+<section>
+  <h2>Nuestros momentos</h2>
+  <div class="galeria" id="galeria"></div>
+</section>
+
+<section>
+  <h2>La carta</h2>
+  <div class="carta">
+    <p>Mi Abi:</p>
+    <p>A veces me gustaría tenerte cerquita, poder mirarte a los ojos mientras te digo todo esto y abrazarte sin tener que pensar en los kilómetros que hoy nos separan. Hay tantas cosas que quisiera decirte, tantos besos que tengo guardados y tantos abrazos que esperan para el 17 de diciembre.</p>
+    <p>Quiero que sepas que sos una persona muy especial para mí. No sabés lo lindo que es despertarme y saber que tengo a alguien como vos en mi vida, alguien que me hace sonreír con un mensaje, que me vuelve loco con sus ojitos y cuya sonrisa puede cambiarme el día por completo.</p>
+    <p>Me encanta pensar en todo lo que vivimos, en cómo empezó nuestra historia, en las veces que nos encontramos, en cada abrazo, cada beso y cada momento que fuimos compartiendo. Y me emociona todavía más pensar en todo lo que nos queda por vivir. Tenemos muchísimas cosas por conocer, lugares por visitar, experiencias por compartir y recuerdos que todavía no existen, pero que algún día vamos a recordar con una sonrisa.</p>
+    <p>También quiero aprovechar esta carta para pedirte perdón por las cosas que pasaron en este día. Perdón si algunas de mis palabras te hicieron sentir presionada, si te hice sentir que tenías que justificar lo que hacías o si no supe expresar de la mejor manera lo que me estaba pasando. A veces te extraño tanto y me cuesta tanto tenerte lejos que termino dejando que mis pensamientos y mis emociones hablen antes que yo. No es una justificación, simplemente quiero que entiendas que estoy aprendiendo, que también tengo muchas cosas por mejorar y que no quiero que mis errores terminen lastimándote.</p>
+    <p>No me gusta estar mal con vos, no me gusta sentirnos distantes y mucho menos quiero que pequeños malentendidos se conviertan en algo que nos vaya alejando. No espero que seamos perfectos ni que nunca tengamos diferencias. Quiero que podamos hablar, escucharnos, entendernos y aprender el uno del otro. Quiero que seamos ese lugar seguro al que ambos podamos volver después de un día complicado.</p>
+    <p>No quiero que sientas que tenés que cambiar quién sos para hacerme feliz, así como tampoco quiero dejar de ser yo. Quiero que encontremos juntos ese equilibrio en el que los dos podamos sentirnos queridos, valorados y acompañados.</p>
+    <p>Si algo deseo es que nunca perdamos las ganas de elegirnos, incluso en los días difíciles. Que nunca nos falten los detalles, las risas, las conversaciones interminables, las miradas cómplices y esas pequeñas demostraciones que hacen que una relación sea tan linda.</p>
+    <p>Y aunque hoy me toque extrañarte desde lejos, quiero que tengas presente que hay alguien que piensa en vos, que se preocupa por cómo estuvo tu día, que se imagina los próximos encuentros y que cuenta los días para volver a tenerte entre sus brazos.</p>
+    <p>Ojalá algún día podamos volver a leer esta carta juntos, quizás riéndonos de las cosas que nos preocupaban cuando recién comenzábamos nuestra historia, recordando cuánto nos extrañábamos y sintiendo orgullo por todo lo que fuimos construyendo.</p>
+    <p>Gracias por ser parte de mi vida, por elegirme y por permitirme compartir este camino con vos.</p>
+    <p>Te amo muchísimo, mi princesita. Nunca te olvides de lo especial que sos para mí y de todas las ganas que tengo de seguir escribiendo nuestra historia.</p>
+    <p>Con todo mi amor, tu novio. ❤️</p>
+  </div>
+</section>
+
+<section>
+  <h2>Nuestra canción 🎵</h2>
+  <p>Zoé – Luna</p>
+  <p class="frase" id="frase"></p>
+  <a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Zo%C3%A9+Luna">Escuchar en YouTube</a>
+</section>
+
+<section class="stats">
+  <h2>Hasta hoy llevamos</h2>
+  <p><b id="tDias">0</b> días</p>
+  <p><b id="tHoras">0</b> horas</p>
+  <p><b id="tMin">0</b> minutos</p>
+  <p><b id="tSeg">0</b> segundos</p>
+  <p style="margin-top:14px">Juntos, para siempre ❤️</p>
+</section>
+
+<div id="lb"><img id="lbimg" alt=""></div>
+
+<script>
+/* ===== COSAS QUE PODÉS CAMBIAR ===== */
+const INICIO = new Date(2026, 10, 1, 2, 53, 0); // año, mes (0=enero, 10=noviembre), día, hora, min, seg
+const ABRAZO = new Date(2026, 11, 17, 0, 0, 0); // 17 de diciembre. Borrá estas dos líneas y el bloque "abrazo" si no lo querés
+const FRASE_CANCION = ""; // escribí aquí un pedacito de la canción si querés
+const FOTOS_MANUAL = []; // solo si no cargan solas: ["foto1.jpg","foto2.jpg"]
+/* =================================== */
+
+const $ = id => document.getElementById(id);
+const fmt = n => n.toLocaleString('es-AR');
+
+function tick(){
+  const ahora = new Date();
+  let meses = (ahora.getFullYear()-INICIO.getFullYear())*12 + ahora.getMonth()-INICIO.getMonth();
+  let base = new Date(INICIO); base.setMonth(INICIO.getMonth()+meses);
+  if (base > ahora){ meses--; base = new Date(INICIO); base.setMonth(INICIO.getMonth()+meses); }
+  let resto = Math.floor((ahora-base)/1000);
+  const dias = Math.floor(resto/86400); resto %= 86400;
+  const horas = Math.floor(resto/3600); resto %= 3600;
+  const min = Math.floor(resto/60);
+  const seg = resto % 60;
+  $('a').textContent = Math.floor(meses/12);
+  $('me').textContent = meses % 12;
+  $('d').textContent = dias;
+  $('h').textContent = horas;
+  $('mi').textContent = min;
+  $('s').textContent = seg;
+
+  const total = Math.floor((ahora-INICIO)/1000);
+  $('tDias').textContent = fmt(Math.floor(total/86400));
+  $('tHoras').textContent = fmt(Math.floor(total/3600));
+  $('tMin').textContent = fmt(Math.floor(total/60));
+  $('tSeg').textContent = fmt(total);
+
+  const faltan = Math.ceil((ABRAZO-ahora)/86400000);
+  if (faltan > 0){ $('abrazo').style.display='block'; $('dias17').textContent = faltan; }
+  else { $('abrazo').style.display='none'; }
+}
+tick(); setInterval(tick, 1000);
+
+if (FRASE_CANCION) $('frase').textContent = FRASE_CANCION;
+
+async function cargarFotos(){
+  let lista = [];
+  try{
+    const user = location.hostname.split('.')[0];
+    const repo = location.pathname.split('/')[1];
+    const r = await fetch('https://api.github.com/repos/'+user+'/'+repo+'/contents/');
+    const j = await r.json();
+    lista = j.filter(f => /\.(jpe?g|png|webp|gif)$/i.test(f.name)).map(f => f.name);
+  }catch(e){}
+  if (!lista.length) lista = FOTOS_MANUAL;
+  const g = $('galeria');
+  lista.forEach(n => {
+    const im = document.createElement('img');
+    im.src = encodeURIComponent(n);
+    im.loading = 'lazy';
+    im.alt = 'Abril y Rodrigo';
+    im.onclick = () => { $('lbimg').src = im.src; $('lb').style.display='flex'; };
+    g.appendChild(im);
+  });
+}
+cargarFotos();
+$('lb').onclick = () => { $('lb').style.display='none'; };
+</script>
+</body>
+</html>
